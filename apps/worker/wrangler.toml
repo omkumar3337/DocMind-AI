@@ -1,0 +1,10 @@
+name = "documind-api"
+main = "src/index.ts"
+compatibility_date = "2025-02-24"
+
+[ai]
+binding = "AI"
+
+[vars]
+ALLOWED_ORIGINS = "https://documind-web.website-accessibility-checker.workers.dev,http://localhost:5173,http://127.0.0.1:5173"
+DAILY_USER_NEURONS_LIMIT = "10000"

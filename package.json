@@ -1,0 +1,24 @@
+{
+  "name": "documind-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DocuMind AI — Lightweight document intelligence and AI workspace monorepo",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/web",
+    "dev:worker": "npm run dev --workspace=apps/worker",
+    "build": "npm run build --workspace=apps/web",
+    "typecheck": "npm run typecheck --workspace=apps/web && npm run typecheck --workspace=apps/worker",
+    "lint": "npm run lint --workspace=apps/web && npm run typecheck --workspace=apps/worker",
+    "test": "npm run test --workspace=apps/web && npm run test --workspace=apps/worker",
+    "test:rls": "npm run test:rls --workspace=apps/web",
+    "preview": "npm run preview --workspace=apps/web"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}

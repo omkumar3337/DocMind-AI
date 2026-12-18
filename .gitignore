@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+*.tsbuildinfo
+
+# Environment variables (keep .env.example tracked)
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+
+# Cloudflare / Wrangler
+.wrangler/
+.dev.vars
+
+# Supabase local artifacts
+supabase/.branches/
+supabase/.temp/
+
+# Coverage & test artifacts
+coverage/
+.nyc_output/
+
+# Logs & caches
+logs/
+*.log
+npm-debug.log*
+.vite/
+.eslintcache
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/

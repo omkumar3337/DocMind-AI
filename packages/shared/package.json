@@ -1,0 +1,13 @@
+{
+  "name": "@documind/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared TypeScript types, constants, and Neuron estimators for DocuMind AI",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0B0E12" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#232B36" stroke-width="2" />
+  <path
+    d="M20 16H36L46 26V46C46 47.6569 44.6569 49 43 49H20C18.3431 49 17 47.6569 17 46V19C17 17.3431 18.3431 16 20 16Z"
+    fill="#171D25"
+    stroke="#34D399"
+    stroke-width="2.2"
+    stroke-linejoin="round"
+  />
+  <path d="M36 16V26H46" stroke="#34D399" stroke-width="2.2" stroke-linejoin="round" />
+  <path d="M24 33H39" stroke="#F1F5F9" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M24 40H34" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round" />
+  <circle cx="42" cy="40" r="3" fill="#10B981" />
+</svg>
